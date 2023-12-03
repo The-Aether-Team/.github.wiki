@@ -1,4 +1,4 @@
-> **Note: This guide requires you to be on mobile.** If for some reason you are unable to do this, you can contact us on our [discord](https://discord.gg/aethermod).
+> **Note: This guide requires you to be on mobile.** If for some reason you are unable to do this, or face any issues during or after the process, you can contact us on our [discord](https://discord.gg/aethermod).
 
 * Navigate to [namemc.com](https://namemc.com/).
 * Type in your Minecraft username to the search bar that has the text `Name / UUID / Server / Skin`.
