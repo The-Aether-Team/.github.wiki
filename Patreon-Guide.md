@@ -18,4 +18,4 @@
 * Paste the UUID copied from NameMC into the "Bio" field.
 ![4](https://github.com/The-Aether-Team/.github/assets/67203206/4a0b3685-c156-4124-8188-bd5df500d7cf)
 
-_**It may take up to an hour for the game to acknowledge that you have perks if you are pledging to a relevant tier.**_
+_**It may take up to an hour for the game to acknowledge that you have perks if you are pledging to a relevant tier. If you plan to change your pledge status or unsubscribe, DO NOT DO IT UNTIL YOU VERIFY YOU HAVE RECEIVED PERKS. If you change it within too short of a timeframe, your pledge may not be picked up by our system, and would require a manual fix on our end.**_
